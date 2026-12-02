@@ -32,10 +32,10 @@ use panic_halt as _;
 
 // ------------------------------------------------------------------ USB の名のり (ソースの値はここだけ)
 
-/// VID。TBD: PID を受けたら、受けた先の VID にする。いまは pid.codes の試験用の番号
-const VID: u16 = 0x1209;
-/// PID。TBD: 申請して受けた値にする。いまは pid.codes の試験用の番号
-const PID: u16 = 0x0001;
+/// VID。Openmoko の VID (下の PID と組で使う)
+const VID: u16 = 0x1d50;
+/// PID。Openmoko から割り当てを受けた番号 (openmoko-usb-oui の usb_product_ids.psv に載っている)
+const PID: u16 = 0x61a7;
 /// 製造元の文字列。USB の文字列の記述子は UTF-16 なので、漢字もそのまま送れる
 const MANUFACTURER: &str = "ASMR技研";
 /// 製品の文字列。TBD
